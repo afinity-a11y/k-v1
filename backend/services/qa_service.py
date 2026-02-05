@@ -100,7 +100,6 @@ Provide a well-formatted markdown response. Use tables for any comparative or st
         messages.append({"role": "user", "content": user_message})
         
         try:
-            print(messages)
             response = self.client.chat.completions.create(
                 model=self.model,
                 messages=messages,
