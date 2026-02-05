@@ -68,7 +68,7 @@ const Sidebar = ({ activeTab, setActiveTab, stats }) => {
       {/* Logo */}
       <div className="p-6 border-b border-gray-100">
         <Logo className="h-4 w-auto" />
-        {/* <p className="text-xs text-gray-400 mt-2">Procurement Q&A System</p> */}
+        <p className="text-xs text-gray-400 mt-2">Procurement Q&A System</p>
       </div>
 
       {/* Navigation */}
